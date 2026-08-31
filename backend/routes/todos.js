@@ -48,7 +48,7 @@ router.put('/:id', async (req, res) => {
     const updatedTodo = await Todo.findOneAndUpdate(
       { _id: req.params.id, userId: req.userId },
       req.body,
-      { new: true }
+      { returnDocument: 'after' }
     );
     if (!updatedTodo) return res.status(404).json({ error: 'Todo not found' });
     res.json(updatedTodo);
@@ -63,7 +63,7 @@ router.put('/:id/restore', async (req, res) => {
     const restored = await Todo.findOneAndUpdate(
       { _id: req.params.id, userId: req.userId },
       { isDeleted: false },
-      { new: true }
+      { returnDocument: 'after' }
     );
     if (!restored) return res.status(404).json({ error: 'Todo not found' });
     res.json(restored);
@@ -89,7 +89,7 @@ router.delete('/:id', async (req, res) => {
     const updated = await Todo.findOneAndUpdate(
       { _id: req.params.id, userId: req.userId },
       { isDeleted: true },
-      { new: true }
+      { returnDocument: 'after' }
     );
     if (!updated) return res.status(404).json({ error: 'Todo not found' });
     res.json({ message: 'Todo moved to trash', todo: updated });
