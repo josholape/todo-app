@@ -1,15 +1,34 @@
 # Todo App
 
 A full-stack todo list application with Google authentication, built with the MERN stack (MongoDB, Express, React, Node.js).
+This is just a beginner friendly application I made for my progression making Full-stack developer journey! 
 
 ## Features
 
-- ✅ Create, edit, complete, and delete todos
-- 📅 Due dates
-- 🏷️ Categories (Work, Personal, Shopping, Other)
-- 🗑️ Soft delete with a Trash view (restore or permanently delete)
-- 🔐 Google Sign-In authentication
-- 👤 Per-user data — each account only sees their own todos
+- Create, edit, complete, and delete todos
+- Due dates
+- Categories (Work, Personal, Shopping, Other)
+- Soft delete with a Trash view (restore or permanently delete)
+- Google Sign-In authentication
+- Per-user data — each account only sees their own todos
+
+## Screenshots
+
+### Main Todo List
+![Dark themed todo dashboard with a task list, category filters, and a clean productivity layout; the app presents a simple, modern interface with soft white text on a black background and a centered list of tasks.](docs/screenshots/mainview.png)
+
+### Login Screen (GoogleOAUTH)
+![Google sign in screen for a todo app with a centered dark background, large Todos heading, subtitle reading Sign in to manage your todos, and a prominent Google sign in button labeled Mag-sign in sa Google; the tone is clean, minimal, and welcoming.](docs/screenshots/googleauthlogin.png)
+
+### Trash View
+![Todo app trash view showing deleted tasks with restore and permanent delete options in a minimalist dark interface; the screen is simple and organized, with a clear focus on managing soft-deleted items.](docs/screenshots/trashview.png)
+
+- with soft delete function
+
+### Login view
+
+![Centered login screen for the Todos app on a dark background, with the heading Todos, the text Sign in to manage your todos, and a Google sign in button reading Mag-sign in sa Google; the design is clean, modern, and calm.](docs/screenshots/loginscreen.png)
+
 
 ## Tech Stack
 
