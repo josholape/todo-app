@@ -1,7 +1,8 @@
 # Todo App
 
 A full-stack todo list application with Google authentication, built with the MERN stack (MongoDB, Express, React, Node.js).
-This is just a beginner friendly application I made for my progression making Full-stack developer journey! 
+This is just a beginner friendly application I made for my progression making Full-stack developer journey!
+My journey will be more self learning and understanding the fundamental of being a full-stack developer (enhancing  myself to learn more and using AI as a tool that help me code than being a VIBE CODER).
 
 ## Features
 
